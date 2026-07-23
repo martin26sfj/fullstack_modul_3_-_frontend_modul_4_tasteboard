@@ -1,0 +1,135 @@
+.recipe-detail-hero {
+  position: relative;
+  width: 100%;
+  max-height: 26rem;
+  overflow: hidden;
+}
+
+.recipe-detail-hero img {
+  width: 100%;
+  height: 26rem;
+  object-fit: cover;
+  display: block;
+}
+
+.recipe-detail-hero-overlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.75), transparent);
+  padding: 3rem 1.5rem 1.5rem;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.recipe-detail-meta {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.badge-category {
+  background: rgba(193, 80, 46, 0.35);
+}
+
+.badge-area {
+  background: rgba(122, 148, 113, 0.35);
+}
+
+.recipe-detail-hero-overlay h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.favorite-button {
+  align-self: flex-start;
+  margin-top: 0.4rem;
+  padding: 0.5rem 1.2rem;
+  border-radius: 999px;
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.favorite-button.active {
+  background: var(--color-error);
+  border-color: var(--color-error);
+}
+
+.recipe-detail-body {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.recipe-detail-body h2 {
+  margin: 0 0 1rem;
+  font-size: 1.3rem;
+}
+
+.instructions {
+  white-space: pre-line;
+  line-height: 1.7;
+  color: var(--color-text);
+}
+
+.no-instructions {
+  color: var(--color-text-muted);
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag {
+  background: var(--color-surface);
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.external-links {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.external-links a {
+  color: var(--color-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.external-links a:hover {
+  text-decoration: underline;
+}
+
+.back-link {
+  color: var(--color-text-muted);
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: var(--color-accent);
+}
+
+@media (max-width: 480px) {
+  .recipe-detail-hero,
+  .recipe-detail-hero img {
+    height: 18rem;
+  }
+}

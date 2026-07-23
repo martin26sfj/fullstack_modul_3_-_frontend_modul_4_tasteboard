@@ -1,0 +1,49 @@
+.note-editor {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  background: var(--color-surface);
+  padding: 1.25rem;
+  border-radius: 1rem;
+}
+
+.note-editor label {
+  font-weight: 700;
+}
+
+.note-editor textarea {
+  width: 100%;
+  resize: vertical;
+  padding: 0.75rem;
+  border-radius: 0.6rem;
+  border: 1px solid var(--color-border);
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.note-editor-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.note-editor-actions button {
+  padding: 0.5rem 1.2rem;
+  border: none;
+  border-radius: 999px;
+  background-color: var(--color-accent);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.note-editor-actions button:hover {
+  background-color: var(--color-accent-dark);
+}
+
+.note-saved {
+  color: var(--color-success);
+  font-weight: 600;
+  font-size: 0.9rem;
+}

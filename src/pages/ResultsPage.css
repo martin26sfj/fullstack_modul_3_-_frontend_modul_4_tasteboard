@@ -1,0 +1,31 @@
+.results-page {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+.results-header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.results-header h1 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.filter-value {
+  color: var(--color-accent);
+  text-transform: capitalize;
+}
+
+.no-favorites {
+  color: var(--color-text-muted);
+}
+
+.no-favorites a {
+  color: var(--color-accent);
+  font-weight: 600;
+}
